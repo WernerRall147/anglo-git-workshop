@@ -1,5 +1,5 @@
 ---
-caption: "Test"
-image: nope
+caption: "Test good"
+image: dojocat
 ---
 
