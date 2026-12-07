@@ -1,4 +1,4 @@
 ---
-caption: "When the merge conflict resolves itself after you explain it to the rubber duck"
-image: minertocat
+caption: "Dry run: typo in image"
+image: minertoca
 ---
