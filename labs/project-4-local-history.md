@@ -4,6 +4,8 @@
 
 > ⚠️ **Golden rule:** only rewrite commits that you haven't pushed. `revert` is the safe tool for shared history.
 
+> ✅ **Everyone can do this lab.** It uses only Git on your own computer: no GitHub account, no fork and no network needed.
+
 ## 1. Create a practice repository (3 min)
 
 Work outside the other repositories (for example, `cd ~` first).

@@ -2,6 +2,8 @@
 
 **Goal:** practise GitHub Flow end to end, hunt down a bug with `git bisect`, undo it safely with `git revert`, then protect `main` and ship a release.
 
+> 🏢 **Signed in with your Anglo (`_anglo`) account?** Enterprise-managed accounts can't fork public repositories. Use a free personal github.com account for this lab, or follow the demo and try it later. [Project 4](project-4-local-history.md) runs entirely on your computer and needs no GitHub account at all.
+
 ## 1. Fork, enable Pages, and see the broken game (5 min)
 
 1. Fork <https://github.com/WernerRall147/anglo-github-games>. Copying only `main` is fine.

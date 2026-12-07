@@ -12,6 +12,8 @@ their version
 >>>>>>> main          ← what's coming in from the other branch
 ```
 
+> 🏢 **Signed in with your Anglo (`_anglo`) account?** Enterprise-managed accounts can't fork public repositories. Use a free personal github.com account, or follow the demo.
+
 ## 1. Fork with all branches (2 min)
 
 1. Open <https://github.com/WernerRall147/anglo-conflict-practice> and click **Fork**.
