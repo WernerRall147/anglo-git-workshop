@@ -8,7 +8,8 @@
 
 1. Fork <https://github.com/WernerRall147/anglo-github-games>. Copying only `main` is fine.
 2. In your fork: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, then choose **Branch: `main` / `(root)`** → **Save**.
-3. After a minute or two, open `https://YOUR-USERNAME.github.io/anglo-github-games/`. You'll get a **404** or the README instead of the game. Something is broken!
+3. Open the **Actions** tab in your fork. If GitHub shows *"Workflows aren't being run on this forked repository"*, click **I understand my workflows, go ahead and enable them**. Pages publishes through Actions, and forks have Actions switched off by default. *(Thanks to Alexandra for spotting this in class.)*
+4. After a minute or two, open `https://YOUR-USERNAME.github.io/anglo-github-games/`. You'll get a **404** or the README instead of the game. Something is broken!
 
 ## 2. Workflow review: fix the README link (10 min)
 
