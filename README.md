@@ -28,7 +28,7 @@ Over two hands-on afternoons, you'll learn Git and GitHub by doing: GitHub Flow,
 >
 > 🔒 **Your company account stays untouched.** A personal github.com account is completely separate from any company GitHub account. You can delete the practice forks, or the whole account, after the workshop.
 
-## During class: how to get help (300 people, one trainer, several helpers)
+## During class: how to get help
 
 | You want to… | Do this |
 |---|---|

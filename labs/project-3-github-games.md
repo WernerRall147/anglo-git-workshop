@@ -2,6 +2,8 @@
 
 **Goal:** practise GitHub Flow end to end, hunt down a bug with `git bisect`, undo it safely with `git revert`, then protect `main` and ship a release.
 
+> 🏢 **Signed in with your Anglo (`_anglo`) account?** Enterprise-managed accounts can't fork public repositories. Use a free personal github.com account for this lab, or follow the demo and try it later. [Project 4](project-4-local-history.md) runs entirely on your computer and needs no GitHub account at all.
+
 ## 1. Fork, enable Pages, and see the broken game (5 min)
 
 1. Fork <https://github.com/WernerRall147/anglo-github-games>. Copying only `main` is fine.
@@ -35,10 +37,10 @@ The game's start page, `index.html`, has gone missing. Which commit removed it?
 **The long way (you test each step yourself):**
 
 ```sh
-git log --oneline | tail -1         # the first commit: the game worked here (good)
+git log --oneline --reverse | head -3   # find "add base project files": the game worked here (good)
 git bisect start
 git bisect bad HEAD
-git bisect good <FIRST-COMMIT-SHA>
+git bisect good <GOOD-SHA>
 ls index.html                       # exists? → git bisect good   missing? → git bisect bad
 # repeat until Git prints "<sha> is the first bad commit"
 git bisect reset
@@ -47,12 +49,12 @@ git bisect reset
 **The short way (Git runs the test for you):**
 
 ```sh
-git bisect start HEAD <FIRST-COMMIT-SHA>
+git bisect start HEAD <GOOD-SHA>
 git bisect run ls index.html
 git bisect reset
 ```
 
-> In PowerShell, use `git log --oneline | Select-Object -Last 1` instead of `tail -1`.
+> In PowerShell, use `git log --oneline --reverse | Select-Object -First 3` instead of `head -3`. Don't use the very first commit as "good": it only has a README, so `index.html` is missing there too.
 
 ## 4. Undo it safely with `git revert` (5 min)
 
